@@ -151,6 +151,7 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 
 * [Awesome Embodied AI](https://github.com/wadeKeith/Awesome-Embodied-AI) - embodied AI surveys, VLA models, datasets, simulators, humanoids, and safety.
 * [Awesome Physical AI](https://github.com/keon/awesome-physical-ai) - VLA models, robot foundation models, world models, diffusion policies, evaluation, and safety.
+* [Awesome Embodied AI (BotsTest)](https://github.com/fendouai/awesome-embodied-ai) - robot hardware, simulation tools, models, datasets, and benchmarks in English and Chinese.
 * [Awesome VLA Robotics](https://github.com/Jiaaqiliu/Awesome-VLA-Robotics) - vision-language-action models and robot foundation model papers.
 * [Awesome VLA Papers](https://github.com/hanjianhua44/Awesome-VLA-Papers) - VLA papers covering robotics, autonomous driving, world models, and spatial reasoning.
 * [Awesome World Models](https://github.com/leofan90/Awesome-World-Models) - world models for video generation, embodied AI, robotics, and autonomous driving.
